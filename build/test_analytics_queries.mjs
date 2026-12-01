@@ -35,6 +35,20 @@ function observe(search, { lang = 'de', granted = true, referrer = '', pathname 
   return { appended, sent, config };
 }
 
+test('December consultation links require the full reviewed tuple and consent', () => {
+  const campaigns=JSON.parse(readFileSync(new URL('../data/ANALYTICS_CAMPAIGNS.json',import.meta.url),'utf8'));
+  const rows=Object.entries(campaigns).filter(([id])=>/-202612(01|03|07|10)-/.test(id));
+  assert.equal(rows.length,12);
+  for(const [id,row] of rows) {
+    const query='?'+new URLSearchParams(Object.entries(row).map(([key,value])=>['utm_'+key,value]));
+    const opts={campaigns,pathname:'/produkte/plasmaschneiden/schneidtische/'};
+    assert.equal(observe(query,opts).appended.length,1,id);
+    assert.equal(observe(query,{...opts,granted:false}).appended.length,0,id);
+    assert.equal(observe(query+'&email=private@example.invalid',opts).appended.length,0,id);
+    assert.equal(observe(query.replace('beratung-2026-12','unknown-campaign'),opts).appended.length,0,id);
+  }
+});
+
 test('registered product choices and services measure only canonical contact URLs', () => {
   for (const lang of ['de', 'fr', 'it', 'en', 'es']) {
     for (const search of ['?product=mms&option=mms-3000-ex', '?product=plasmafix-51&option=unit-centre', '?service=repair', '?service=calib', '?service=auto', '?service=overview']) {

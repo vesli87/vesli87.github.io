@@ -466,7 +466,7 @@
     },
     "Schneidtische": {
       "de": {
-        "intro": "MPT 3001 bietet 3000 × 1500 mm Arbeitsbereich, MyPlasm, MiniCAD und einen 21-Zoll-Industrie-PC. MPT 2501 ist die kleinere Alternative mit 2500 × 1250 mm. Beide werden mit einer Theta-Stromquelle angeboten.",
+        "intro": "Vom DXF-Plan zum eigenen Blechteil: MPT 3001 bearbeitet Formate bis 3000 × 1500 mm, MPT 2501 bis 2500 × 1250 mm. Vergleichen Sie Arbeitsbereich und Theta-Stromquelle für Ihre Zuschnitte.",
         "criteria": [
           [
             "Blechformat vergleichen",
@@ -477,13 +477,17 @@
             "Beide Modelle nutzen das System CNC von MAHE und unterstützen DXF sowie HPGL/PLT. Nennen Sie Werkstoff, Blechdicke, verfügbare Fläche, Netzanschluss und Druckluft für die Zusammenstellung des Sets."
           ],
           [
-            "Welche Teile fertigen Sie?",
-            "Nennen Sie die gewünschte Masshaltigkeit und die Stückzahlen und halten Sie eine Beispielzeichnung bereit. Damit lassen sich Schnittaufgabe und benötigter Anlagenumfang vor dem Angebot klären."
+            "Schnittqualität statt nur Maximaldicke",
+            "Unterscheiden Sie saubere Konturschnitte von Trennschnitten. Nennen Sie Werkstoff, typische und grösste Blechdicke sowie Anforderungen an Kanten und Masshaltigkeit. Eine Maximaldicke allein bestätigt keine geeignete Schnittqualität."
+          ],
+          [
+            "Wiederkehrende Teile und Lieferumfang",
+            "Halten Sie eine Beispielzeichnung und typische Stückzahlen bereit. Tisch, Theta-Stromquelle, Brenner, Zubehör, Aufstellung und Einweisung werden im Angebot einzeln abgestimmt."
           ]
         ]
       },
       "fr": {
-        "intro": "MPT 3001 offre une zone de travail de 3000 × 1500 mm, MyPlasm, MiniCAD et un PC industriel de 21 pouces. MPT 2501 constitue l’alternative plus petite de 2500 × 1250 mm. Les deux sont proposés avec une source Theta.",
+        "intro": "Du plan DXF à votre propre pièce : le MPT 3001 offre jusqu’à 3000 × 1500 mm, le MPT 2501 jusqu’à 2500 × 1250 mm. Comparez la surface de travail et la source Theta pour vos découpes.",
         "criteria": [
           [
             "Comparer les formats",
@@ -494,13 +498,17 @@
             "Les deux utilisent le système CNC de MAHE et acceptent DXF ainsi que HPGL/PLT. Précisez matériau, épaisseur, espace disponible, alimentation et air comprimé pour composer l’ensemble."
           ],
           [
-            "Quelles pièces fabriquez-vous ?",
-            "Précisez les tolérances dimensionnelles souhaitées et les quantités. Préparez un exemple de plan. Ces éléments permettent de définir la tâche de découpe et les équipements nécessaires avant l’offre."
+            "Qualité de coupe et épaisseur maximale",
+            "Distinguez la découpe de contours de qualité de la simple séparation. Précisez le matériau, les épaisseurs habituelle et maximale, ainsi que les exigences sur les chants et les cotes. L’épaisseur maximale seule ne garantit pas la qualité requise."
+          ],
+          [
+            "Pièces récurrentes et contenu de l’offre",
+            "Préparez un exemple de plan et les quantités habituelles. Table, source Theta, torche, accessoires, installation et prise en main sont définis séparément dans l’offre."
           ]
         ]
       },
       "it": {
-        "intro": "MPT 3001 offre un’area di lavoro di 3000 × 1500 mm, MyPlasm, MiniCAD e un PC industriale da 21 pollici. MPT 2501 è l’alternativa più piccola da 2500 × 1250 mm. Entrambi sono proposti con generatore Theta.",
+        "intro": "Dal disegno DXF al vostro pezzo: MPT 3001 offre fino a 3000 × 1500 mm, MPT 2501 fino a 2500 × 1250 mm. Confrontate area di lavoro e generatore Theta per i vostri tagli.",
         "criteria": [
           [
             "Confrontare i formati",
@@ -511,13 +519,17 @@
             "Entrambi utilizzano il sistema CNC di MAHE e supportano DXF e HPGL/PLT. Specificate materiale, spessore, spazio disponibile, alimentazione e aria compressa per definire il set."
           ],
           [
-            "Quali pezzi producete?",
-            "Indicate le tolleranze dimensionali richieste e le quantità e preparate un disegno di esempio. Questi dati aiutano a definire il lavoro di taglio e le attrezzature necessarie prima dell’offerta."
+            "Qualità di taglio e spessore massimo",
+            "Distinguete il taglio di contorni di qualità dal semplice taglio di separazione. Indicate materiale, spessore abituale e massimo e requisiti di bordi e precisione dimensionale. Il solo spessore massimo non conferma la qualità richiesta."
+          ],
+          [
+            "Pezzi ricorrenti e contenuto dell’offerta",
+            "Preparate un disegno di esempio e le quantità abituali. Tavolo, generatore Theta, torcia, accessori, installazione e istruzione vengono concordati singolarmente nell’offerta."
           ]
         ]
       },
       "en": {
-        "intro": "MPT 3001 offers a 3000 × 1500 mm working area, MyPlasm, MiniCAD and a 21-inch industrial PC. MPT 2501 is the smaller 2500 × 1250 mm alternative. Both are offered with a Theta power source.",
+        "intro": "From a DXF drawing to your own sheet-metal part: MPT 3001 offers up to 3000 × 1500 mm and MPT 2501 up to 2500 × 1250 mm. Compare the working area and Theta power source for your cutting tasks.",
         "criteria": [
           [
             "Compare sheet formats",
@@ -528,13 +540,17 @@
             "Both models use the MAHE CNC system and support DXF and HPGL/PLT. Specify material, thickness, available floor area, mains connection and compressed air to configure the set."
           ],
           [
-            "Which parts do you make?",
-            "State the required dimensional accuracy and quantities and have an example drawing ready. This helps clarify the cutting task and required system scope before the quotation."
+            "Cut quality and maximum thickness",
+            "Distinguish quality contour cutting from severance cutting. State the material, usual and maximum thickness, and edge and dimensional requirements. Maximum thickness alone does not confirm the required cut quality."
+          ],
+          [
+            "Repeat parts and quotation scope",
+            "Have an example drawing and typical quantities ready. The table, Theta power source, torch, accessories, installation and familiarisation are agreed separately in the quotation."
           ]
         ]
       },
       "es": {
-        "intro": "MPT 3001 ofrece un área de trabajo de 3000 × 1500 mm, MyPlasm, MiniCAD y PC industrial de 21 pulgadas. MPT 2501 es la alternativa más pequeña de 2500 × 1250 mm. Ambos se ofrecen con fuente Theta.",
+        "intro": "Del plano DXF a su propia pieza de chapa: MPT 3001 ofrece hasta 3000 × 1500 mm y MPT 2501 hasta 2500 × 1250 mm. Compare el área de trabajo y la fuente Theta para sus tareas de corte.",
         "criteria": [
           [
             "Comparar formatos de chapa",
@@ -545,8 +561,12 @@
             "Ambos modelos utilizan el sistema CNC de MAHE y admiten DXF y HPGL/PLT. Indique el material, el espesor, el espacio disponible, la conexión de red y el aire comprimido para configurar el conjunto."
           ],
           [
-            "¿Qué piezas fabrica?",
-            "Indique la precisión dimensional y las cantidades necesarias y tenga preparado un plano de ejemplo. Así se aclaran la tarea de corte y el alcance necesario del sistema antes de la oferta."
+            "Calidad de corte y espesor máximo",
+            "Distinga el corte de contornos de calidad del simple corte de separación. Indique material, espesor habitual y máximo, y requisitos de bordes y precisión dimensional. El espesor máximo por sí solo no confirma la calidad necesaria."
+          ],
+          [
+            "Piezas recurrentes y alcance de la oferta",
+            "Prepare un plano de ejemplo y las cantidades habituales. Mesa, fuente Theta, antorcha, accesorios, instalación e instrucción se acuerdan por separado en la oferta."
           ]
         ]
       }

@@ -766,5 +766,77 @@
     "medium": "organic_social",
     "campaign": "service_praxis_202611",
     "content": "20261130_service_fehlercode"
+  },
+  "linkedin-20261201-cnc-de": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261201-cnc-de"
+  },
+  "facebook-20261201-cnc-de": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261201-cnc-de"
+  },
+  "instagram-20261201-cnc-de": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261201-cnc-de"
+  },
+  "linkedin-20261203-tig-de": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261203-tig-de"
+  },
+  "facebook-20261203-tig-de": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261203-tig-de"
+  },
+  "instagram-20261203-tig-de": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261203-tig-de"
+  },
+  "linkedin-20261207-cleaning-de": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261207-cleaning-de"
+  },
+  "facebook-20261207-cleaning-de": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261207-cleaning-de"
+  },
+  "instagram-20261207-cleaning-de": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261207-cleaning-de"
+  },
+  "linkedin-20261210-service-de": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261210-service-de"
+  },
+  "facebook-20261210-service-de": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261210-service-de"
+  },
+  "instagram-20261210-service-de": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "beratung-2026-12",
+    "content": "20261210-service-de"
   }
 }

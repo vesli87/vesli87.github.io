@@ -122,6 +122,21 @@ Cloudflare misst diesen Einstieg weiterhin nicht. Es wird kein Meta Pixel gelade
 
 ## 2. Architektur
 
+Seit dem 01.12.2026 stehen die datenbasierten Modellvergleiche auf den
+bestehenden CNC-Schneidtisch- und WIG/TIG-Unterkategorieseiten vor dem
+Produktgitter. Direkte Sprunglinks führen zu Geräten und Auswahlcheckliste.
+Die CNC-Checkliste ergänzt in DE/FR/IT/EN/ES die Abgrenzung von Qualitäts-
+und Trennschnitt sowie die Abstimmung von Lieferumfang und Einweisung.
+Keine zusätzliche Landingpage, neue Leistungszusage oder zusätzliche
+Erfassung persönlicher Daten; vorhandene Kontaktwege und Statistikgrenzen
+bleiben massgebend.
+Der begrenzte UTM-Registerumfang steigt von 128 auf 256 geprüfte Einträge,
+da die bisherigen 128 Plätze vollständig belegt waren. Die Dezember-Serie
+nutzt ausschliesslich zwölf feste öffentliche Vierer-Kombinationen der
+explizit zugelassenen Kampagne `beratung-2026-12`. Bestehende Links bleiben
+gültig; unbekannte Werte, Zusatzparameter und fehlende Zustimmung bleiben
+ausgeschlossen. Die Registrierung ist kein Nachweis einer Veröffentlichung.
+
 ```
 data/*.json           ← Single Source of Truth (Produkte, Kategorien, Übersetzungen)
 build/i18n_extra.json ← SEO-/AEO-Texte, FAQ, Rechtstexte (von Hand gepflegt)

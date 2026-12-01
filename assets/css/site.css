@@ -1882,10 +1882,15 @@ body:has(.mega.open),body:has(.cart.open){overflow:hidden}
 }
 @media screen{
   .catalog-comparison{margin-top:28px}
-  .catalog-comparison h3{font-size:22px;line-height:1.3;margin:0 0 12px}
+  .catalog-comparison :is(h2,h3){font-size:22px;line-height:1.3;margin:0 0 12px}
   .catalog-comparison>p{max-width:920px;margin:0 0 18px}
   .catalog-comparison .spectab{min-width:600px}
   .catalog-comparison tbody th a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.catalog-shortcuts{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0 0 24px}
+.catalog-shortcuts a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;padding:8px 0}
+:is(#catalog-products,#selection-checklist){scroll-margin-top:230px}
+.catalog-shortcuts+.catalog-comparison{margin-top:0;margin-bottom:32px}
+@media(max-width:700px){:is(#catalog-products,#selection-checklist){scroll-margin-top:170px}}
 }
 
 /* Task-led entry and a short route from equipment selection to an enquiry. */

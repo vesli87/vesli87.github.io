@@ -107,7 +107,20 @@ class SearchPresentationTests(unittest.TestCase):
                     for key in row['fields']:
                         self.assertIn(C.trV(lang,product['specs'][key]),html)
                 page=PG.page_cat(lang,C.CAT_BY_ID[row['cat']],row['sub'])[1]
-                self.assertIn(html,page)
+                level = 2 if row['id'] in ('cnc-tables','tig-selection') else 3
+                self.assertIn(PG.category_comparison(lang,row['cat'],row['sub'],level),page)
+
+    def test_model_comparison_precedes_products_and_checklists_remain_reachable(self):
+        for lang in C.LANGS:
+            for cid,sub,ident in [('plasmaschneiden','Schneidtische','cnc-tables'),
+                                  ('schweissgeraete','WIG / TIG','tig-selection')]:
+                html=PG.page_cat(lang,C.CAT_BY_ID[cid],sub)[1]
+                self.assertLess(html.index('id="compare-'+ident+'"'),html.index('id="catalog-products"'))
+                self.assertEqual(html.count('id="compare-'+ident+'"'),1)
+                self.assertEqual(html.count('id="selection-checklist"'),1)
+                self.assertIn('href="#selection-checklist"',html)
+                self.assertIn('href="#catalog-products"',html)
+                self.assertIn('data-print-page',html)
 
     def test_unknown_or_unrelated_comparison_specs_are_rejected(self):
         for fault in ('unknown_field','wrong_product','missing_language'):

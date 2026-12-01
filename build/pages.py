@@ -871,7 +871,7 @@ def buying_guide(lang, cid):
             + f'<a class="btn ghost" href="{e(C.u_page(lang, "contact"))}">{e(C.t(lang, "consult"))}</a></section>')
 
 
-def category_comparison(lang, cid, sub):
+def category_comparison(lang, cid, sub, heading_level=3):
     row = next((item for item in C.CATEGORY_COMPARISONS if (item['cat'], item['sub']) == (cid, sub)), None)
     if not row:
         return ''
@@ -883,7 +883,7 @@ def category_comparison(lang, cid, sub):
         cells = ''.join(f'<td>{e(C.trV(lang, product["specs"][key]))}</td>' for key in row['fields'])
         body += (f'<tr><th scope="row"><a href="{e(C.u_prod(lang, product))}">'
                  f'{e(C.pFullName(lang, product))}</a></th>{cells}</tr>')
-    return (f'<div class="catalog-comparison"><h3 id="{e(ident)}">{e(copy["title"])}</h3>'
+    return (f'<div class="catalog-comparison"><h{heading_level} id="{e(ident)}">{e(copy["title"])}</h{heading_level}>'
             f'<p>{e(copy["note"])}</p><div class="spectab-scroll" tabindex="0" role="region" '
             f'aria-labelledby="{e(ident)}"><table class="spectab">'
             f'<caption class="sr-only">{e(copy["title"])}</caption><thead><tr>'
@@ -891,14 +891,15 @@ def category_comparison(lang, cid, sub):
             f'<tbody>{body}</tbody></table></div></div>')
 
 
-def subcategory_guide(lang, cid, sub):
+def subcategory_guide(lang, cid, sub, comparison=True):
     guide = C.SUBCATEGORY_GUIDES[cid][sub][lang]
-    checklist = (cid, sub) == ('schweissgeraete', 'WIG / TIG')
+    checklist = (cid, sub) in (('schweissgeraete', 'WIG / TIG'), ('plasmaschneiden', 'Schneidtische'))
+    title_key = ('cnc_checklist_title' if cid == 'plasmaschneiden' else 'tig_checklist_title') if checklist else 'subcategory_guide_title'
     criteria = ''.join(f'<dt>{e(title)}</dt><dd>{e(text)}</dd>'
                        for title, text in guide['criteria'])
     return (f'<section class="buying-guide"' + (' id="selection-checklist"' if checklist else '')
-            + f'><h2>{e(C.t(lang, "tig_checklist_title" if checklist else "subcategory_guide_title"))}</h2>'
-            f'<dl>{criteria}</dl>' + category_comparison(lang, cid, sub)
+            + f'><h2>{e(C.t(lang, title_key))}</h2>'
+            f'<dl>{criteria}</dl>' + (category_comparison(lang, cid, sub) if comparison else '')
             + editorial_links(lang, C.GUIDE_LINKS['subcategories'][cid][sub])
             + (f'<button class="btn ghost" type="button" data-print-page hidden>{e(C.t(lang,"print_page"))}</button> ' if checklist else '')
             + f'<a class="btn ghost" href="{e(category_contact_url(lang, cid, sub))}">{e(C.t(lang, "consult"))}</a></section>')
@@ -982,15 +983,22 @@ def page_cat(lang, c, sub=None):
             f'<a class="chip{" active" if target == url else ""}" href="{e(target)}">'
             f'{e(label)}</a>')
     chips = '<div class="chips">' + "".join(chip_html) + "</div>"
+    compare_first = (cid, sub) in (('schweissgeraete', 'WIG / TIG'), ('plasmaschneiden', 'Schneidtische'))
+    shortcuts = (f'<nav class="catalog-shortcuts" aria-label="{e(C.t(lang,"catalogue_jump_label"))}">'
+                 f'<a href="#catalog-products">{e(C.t(lang,"sec_all"))}</a>'
+                 f'<a href="#selection-checklist">{e(C.t(lang,"cnc_checklist_title" if cid == "plasmaschneiden" else "tig_checklist_title"))}</a>'
+                 '</nav>') if compare_first else ''
 
     body = (
         R.cbar(lang, crumb_items=crumb, h1=h1, desc=lead, chips=chips)
         + '<div class="catalog"><div class="wrap">'
         + category_consultation(lang, cid, sub)
-        + f'<div class="cathead"><h2>{e(C.subT(lang, sub) if sub else C.t(lang,"sec_all"))}</h2>'
+        + shortcuts
+        + (category_comparison(lang, cid, sub, heading_level=2) if compare_first else '')
+        + f'<div class="cathead" id="catalog-products"><h2>{e(C.subT(lang, sub) if sub else C.t(lang,"sec_all"))}</h2>'
           f'<span class="count">{len(items)} {e(C.t(lang,"items",n=len(items)))} · {e(C.t(lang,"poa"))}</span></div>'
         + R.pgrid(lang, items)
-        + (subcategory_guide(lang, cid, sub) if sub else buying_guide(lang, cid)) + "</div></div>"
+        + (subcategory_guide(lang, cid, sub, comparison=not compare_first) if sub else buying_guide(lang, cid)) + "</div></div>"
     )
     # Die Vorschau muss zur gefilterten Kategorie passen: das allgemeine
     # HyperMIG-Herobild ist z. B. fuer Plasma oder Reinigung irrefuehrend.

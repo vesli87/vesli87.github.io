@@ -724,7 +724,9 @@
     "photo_png_hq": "HQ-Bild als PNG",
     "verf_editorial": "Fachlicher Überblick von VES-TECH Swiss. Die technischen Quellen sind unten verlinkt.",
     "header_workshop": "Partnerwerkstatt Herisau",
-    "header_appointment": "nach Vereinbarung"
+    "header_appointment": "nach Vereinbarung",
+    "cnc_checklist_title": "Checkliste für Ihre CNC-Anfrage",
+    "catalogue_jump_label": "Direkt zur Auswahl"
   },
   "fr": {
     "locale": "fr_CH",
@@ -1450,7 +1452,9 @@
     "photo_png_hq": "Image HQ en PNG",
     "verf_editorial": "Guide technique de VES-TECH Swiss. Les sources techniques sont liées ci-dessous.",
     "header_workshop": "Atelier partenaire à Herisau",
-    "header_appointment": "sur rendez-vous"
+    "header_appointment": "sur rendez-vous",
+    "cnc_checklist_title": "Préparer votre demande CNC",
+    "catalogue_jump_label": "Accès direct au choix"
   },
   "it": {
     "locale": "it_CH",
@@ -2176,7 +2180,9 @@
     "photo_png_hq": "Immagine HQ in PNG",
     "verf_editorial": "Guida tecnica di VES-TECH Swiss. Le fonti tecniche sono collegate qui sotto.",
     "header_workshop": "Officina partner a Herisau",
-    "header_appointment": "su appuntamento"
+    "header_appointment": "su appuntamento",
+    "cnc_checklist_title": "Preparare la richiesta CNC",
+    "catalogue_jump_label": "Accesso rapido alla scelta"
   },
   "en": {
     "locale": "en_CH",
@@ -2902,7 +2908,9 @@
     "photo_png_hq": "HQ image as PNG",
     "verf_editorial": "Technical guide by VES-TECH Swiss. Technical sources are linked below.",
     "header_workshop": "Partner workshop in Herisau",
-    "header_appointment": "by appointment"
+    "header_appointment": "by appointment",
+    "cnc_checklist_title": "CNC enquiry checklist",
+    "catalogue_jump_label": "Go straight to your selection"
   },
   "es": {
     "locale": "es_CH",
@@ -3628,6 +3636,8 @@
     "photo_png_hq": "Imagen HQ en PNG",
     "verf_editorial": "Guía técnica de VES-TECH Swiss. Las fuentes técnicas están enlazadas más abajo.",
     "header_workshop": "Taller asociado en Herisau",
-    "header_appointment": "con cita previa"
+    "header_appointment": "con cita previa",
+    "cnc_checklist_title": "Preparar su consulta CNC",
+    "catalogue_jump_label": "Acceso directo a la selección"
   }
 }

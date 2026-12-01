@@ -120,4 +120,13 @@ class GrowthTests(unittest.TestCase):
             with self.assertRaises(ValueError): C.analytics_campaigns()
 
 
+    def test_campaign_registry_stays_bounded_and_rejects_unreviewed_campaigns(self):
+        with patch.object(C, 'ANALYTICS_CAMPAIGNS', {str(i): {} for i in range(257)}):
+            with self.assertRaises(ValueError): C.analytics_campaigns()
+        invalid = copy.deepcopy(C.ANALYTICS_CAMPAIGNS)
+        invalid['linkedin-20261201-cnc-de']['campaign'] = 'unreviewed-campaign'
+        with patch.object(C, 'ANALYTICS_CAMPAIGNS', invalid):
+            with self.assertRaises(ValueError): C.analytics_campaigns()
+
+
 if __name__ == '__main__': unittest.main()

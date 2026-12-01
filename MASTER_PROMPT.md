@@ -1832,3 +1832,13 @@ ein lokaler Entwurf oder Registereintrag beweist keine externe Änderung.
   Hochauflösende PNG-Downloads bleiben von kleinen Seitenvorschauen getrennt.
   Konkrete Crawl-Ergebnisse stehen in lokalen Auditberichten, nicht als
   Erfolgsgarantien im öffentlichen Website-Inhalt.
+
+### Suchdarstellung der CNC-Auswahl, 01.12.2026
+
+Die bestehenden fünf CNC-Schneidtischübersichten benennen die Schweiz in ihren
+individuellen Suchbeschreibungen und die Schweiz sowie Liechtenstein im
+sichtbaren Beratungstext. Quelle sind die bestätigten Liefergebiete und die
+bestehenden MPT-Arbeitsbereiche. Titel, URLs, Herstellerdaten und das
+Vergleichslayout bleiben erhalten. Keine zusätzlichen Ortsseiten, eigenen
+Filialen, Herstellerbeauftragungen oder garantierten Suchpositionen. Die
+Metadaten bleiben je Sprache vollständig und höchstens 155 Zeichen lang.

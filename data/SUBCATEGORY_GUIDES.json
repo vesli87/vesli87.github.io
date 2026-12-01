@@ -466,7 +466,7 @@
     },
     "Schneidtische": {
       "de": {
-        "intro": "Vom DXF-Plan zum eigenen Blechteil: MPT 3001 bearbeitet Formate bis 3000 × 1500 mm, MPT 2501 bis 2500 × 1250 mm. Vergleichen Sie Arbeitsbereich und Theta-Stromquelle für Ihre Zuschnitte.",
+        "intro": "Vom DXF-Plan zum eigenen Blechteil: MPT 3001 bearbeitet Formate bis 3000 × 1500 mm, MPT 2501 bis 2500 × 1250 mm. Vergleichen Sie Arbeitsbereich und Theta-Stromquelle für Ihre Zuschnitte. VES-TECH Swiss berät Betriebe in der Schweiz und in Liechtenstein zur passenden MAHE-Konfiguration.",
         "criteria": [
           [
             "Blechformat vergleichen",
@@ -487,7 +487,7 @@
         ]
       },
       "fr": {
-        "intro": "Du plan DXF à votre propre pièce : le MPT 3001 offre jusqu’à 3000 × 1500 mm, le MPT 2501 jusqu’à 2500 × 1250 mm. Comparez la surface de travail et la source Theta pour vos découpes.",
+        "intro": "Du plan DXF à votre propre pièce : le MPT 3001 offre jusqu’à 3000 × 1500 mm, le MPT 2501 jusqu’à 2500 × 1250 mm. Comparez la surface de travail et la source Theta pour vos découpes. VES-TECH Swiss conseille les entreprises en Suisse et au Liechtenstein sur la configuration MAHE adaptée.",
         "criteria": [
           [
             "Comparer les formats",
@@ -508,7 +508,7 @@
         ]
       },
       "it": {
-        "intro": "Dal disegno DXF al vostro pezzo: MPT 3001 offre fino a 3000 × 1500 mm, MPT 2501 fino a 2500 × 1250 mm. Confrontate area di lavoro e generatore Theta per i vostri tagli.",
+        "intro": "Dal disegno DXF al vostro pezzo: MPT 3001 offre fino a 3000 × 1500 mm, MPT 2501 fino a 2500 × 1250 mm. Confrontate area di lavoro e generatore Theta per i vostri tagli. VES-TECH Swiss consiglia le aziende in Svizzera e nel Liechtenstein sulla configurazione MAHE adatta.",
         "criteria": [
           [
             "Confrontare i formati",
@@ -529,7 +529,7 @@
         ]
       },
       "en": {
-        "intro": "From a DXF drawing to your own sheet-metal part: MPT 3001 offers up to 3000 × 1500 mm and MPT 2501 up to 2500 × 1250 mm. Compare the working area and Theta power source for your cutting tasks.",
+        "intro": "From a DXF drawing to your own sheet-metal part: MPT 3001 offers up to 3000 × 1500 mm and MPT 2501 up to 2500 × 1250 mm. Compare the working area and Theta power source for your cutting tasks. VES-TECH Swiss advises businesses in Switzerland and Liechtenstein on a suitable MAHE configuration.",
         "criteria": [
           [
             "Compare sheet formats",
@@ -550,7 +550,7 @@
         ]
       },
       "es": {
-        "intro": "Del plano DXF a su propia pieza de chapa: MPT 3001 ofrece hasta 3000 × 1500 mm y MPT 2501 hasta 2500 × 1250 mm. Compare el área de trabajo y la fuente Theta para sus tareas de corte.",
+        "intro": "Del plano DXF a su propia pieza de chapa: MPT 3001 ofrece hasta 3000 × 1500 mm y MPT 2501 hasta 2500 × 1250 mm. Compare el área de trabajo y la fuente Theta para sus tareas de corte. VES-TECH Swiss asesora a empresas en Suiza y Liechtenstein sobre la configuración MAHE adecuada.",
         "criteria": [
           [
             "Comparar formatos de chapa",

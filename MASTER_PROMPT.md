@@ -1851,3 +1851,16 @@ Deutsch, Tschechisch und Polnisch; andere Sprachen per E-Mail. Die bisherigen
 separaten Englisch-Zusagen in Impressum und Unternehmensvorstellung sind
 ersetzt. Die Vorlagen setzen den gemeinsamen Text HTML-escaped ein; keine
 Änderung an Öffnungszeiten oder weiteren Sprachzusagen.
+
+### Auswahlhilfen für gezielt geprüfte Zubehörseiten, 01.12.2026
+
+Neun ergänzte Produkt-Ratgeber in `PRODUCT_GUIDES.json` verwenden nur die
+vorhandenen geprüften P-/ACC-Daten: HyperMIG-Vorschubrollen, MF155/MF250,
+MT170 V/MT260/MT260 V, Massekabel 25 mm², S-25-Verschleissteilebox und PSHB125.
+Alle fünf Sprachfassungen erklären konkrete Auswahlpunkte, vorhandene Längen,
+Bedienoptionen und die Abgrenzung der Brennertypen. Gerätezuordnung ist keine
+neue Zusage von Schweissverfahren oder universeller Anschlusskompatibilität.
+Keine zusätzliche Strombelastbarkeit, Schnittgrenze oder Lieferzusage wird aus
+Modellnamen oder ähnlichen Fotos abgeleitet. Neue Routen sind nicht nötig; die
+bestehenden Produktseiten und kontextbezogenen Links bleiben massgeblich.
+Suchmaschinen entscheiden weiterhin selbst über Aufnahme und Platzierung.

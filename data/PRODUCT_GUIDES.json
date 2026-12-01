@@ -1772,5 +1772,498 @@
         "¿Sus piezas necesitan más de 2500 × 1250 mm? Compare el MPT 3001 de 3000 × 1500 mm; el equipamiento se define para cada modelo."
       ]
     }
+  },
+  "drahtvorschubrollen-hyper": {
+    "sources": [
+      "P.json#drahtvorschubrollen-hyper",
+      "ACC.json",
+      "PRODUCT_SEO.json#drahtvorschubrollen-hyper"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "hypermig-x"
+      },
+      {
+        "kind": "product",
+        "id": "hypermig-twin"
+      }
+    ],
+    "de": {
+      "intro": "Die passende Vorschubrolle richtet sich nach Drahtwerkstoff, Drahtdurchmesser und Geräteausführung. Für HyperMIG X sind Stahl-, Aluminium- und gerändelte Ausführungen getrennt aufgeführt.",
+      "checks": [
+        "Geben Sie Drahtwerkstoff und Durchmesser an. Wählen Sie die Nutabmessung aus der jeweiligen Tabellenzeile; gleiche Abmessungen allein bedeuten nicht dieselbe Rollenausführung.",
+        "Nennen Sie das genaue Modell und den vorhandenen Vorschub. Die serienmässige Bestückung unterscheidet sich zwischen der 300-A-Ausführung und den Ausführungen mit 350–600 A."
+      ]
+    },
+    "fr": {
+      "intro": "Le choix du galet dépend du matériau du fil, de son diamètre et de la version du poste. Les versions pour acier, pour aluminium et moletées sont indiquées séparément pour HyperMIG X.",
+      "checks": [
+        "Indiquez le matériau et le diamètre du fil. Choisissez la dimension de gorge dans la ligne correspondante du tableau ; des dimensions identiques ne désignent pas forcément le même type de galet.",
+        "Précisez le modèle exact et le dévidoir existant. Les galets montés de série diffèrent entre la version 300 A et les versions 350–600 A."
+      ]
+    },
+    "it": {
+      "intro": "Il rullo di avanzamento va scelto in base a materiale e diametro del filo e alla versione del generatore. Per HyperMIG X sono riportate separatamente le versioni per acciaio, alluminio e zigrinate.",
+      "checks": [
+        "Indicate materiale e diametro del filo. Scegliete la scanalatura nella relativa riga della tabella: dimensioni uguali non identificano necessariamente lo stesso tipo di rullo.",
+        "Precisate il modello e il trainafilo esistenti. La dotazione di serie cambia tra la versione da 300 A e quelle da 350–600 A."
+      ]
+    },
+    "en": {
+      "intro": "Select the feed roller by wire material, wire diameter and machine version. Steel, aluminium and knurled versions are listed separately for HyperMIG X.",
+      "checks": [
+        "State the wire material and diameter. Select the groove size from the corresponding table row; matching dimensions alone do not identify the same roller type.",
+        "Specify the exact model and existing feeder. The standard roller sizes differ between the 300 A version and the 350–600 A versions."
+      ]
+    },
+    "es": {
+      "intro": "El rodillo se elige según el material y el diámetro del hilo y la versión del equipo. Para HyperMIG X se indican por separado las versiones para acero, aluminio y moleteadas.",
+      "checks": [
+        "Indique el material y el diámetro del hilo. Elija la ranura en la fila correspondiente de la tabla: unas dimensiones iguales no identifican necesariamente el mismo tipo de rodillo.",
+        "Especifique el modelo exacto y el alimentador existente. Los rodillos de serie difieren entre la versión de 300 A y las de 350–600 A."
+      ]
+    }
+  },
+  "mf155": {
+    "sources": [
+      "P.json#mf155",
+      "ACC.json",
+      "PRODUCT_SEO.json#mf155"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "mf250"
+      },
+      {
+        "kind": "product",
+        "id": "ecomig"
+      },
+      {
+        "kind": "product",
+        "id": "mms"
+      }
+    ],
+    "de": {
+      "intro": "Beim gasgekühlten MF155 wählen Sie zwischen 3 und 4 m Schlauchpaketlänge. Die optionale Up/Down-Bedienung ist für die 4-m-Ausführung angegeben.",
+      "checks": [
+        "Nennen Sie die genaue EcoMIG- oder MMS-Ausführung, den Arbeitsstrom und die benötigte Reichweite. Anschluss und Belastbarkeit werden für diese Kombination geprüft.",
+        "Geben Sie ausdrücklich an, ob Sie Up/Down benötigen. Vergleichen Sie mit dem separat beschriebenen MF250 die passende Länge, Bedienung und Belastbarkeit für Ihren Arbeitsstrom."
+      ]
+    },
+    "fr": {
+      "intro": "Le MF155 refroidi par gaz est proposé avec un faisceau de 3 ou 4 m. La commande Up/Down en option est indiquée pour la version de 4 m.",
+      "checks": [
+        "Précisez la version exacte EcoMIG ou MMS, le courant de travail et la portée nécessaire. Le raccordement et la capacité de charge sont à vérifier pour cette combinaison.",
+        "Indiquez explicitement si la commande Up/Down est nécessaire. Comparez avec le MF250 décrit séparément la longueur, la commande et la capacité de charge adaptées au courant de travail."
+      ]
+    },
+    "it": {
+      "intro": "Per la torcia MF155 raffreddata a gas potete scegliere un fascio cavi da 3 o 4 m. Il comando Up/Down opzionale è indicato per la versione da 4 m.",
+      "checks": [
+        "Precisate la versione EcoMIG o MMS, la corrente di lavoro e la raggio d’azione necessario. Collegamento e capacità di carico vanno verificati per questa combinazione.",
+        "Indicate espressamente se serve Up/Down. Confrontate con MF250, descritto separatamente, lunghezza, comandi e capacità di carico adatti alla corrente di lavoro."
+      ]
+    },
+    "en": {
+      "intro": "The gas-cooled MF155 offers a choice of 3 or 4 m cable assemblies. Optional Up/Down control is specified for the 4 m version.",
+      "checks": [
+        "State the exact EcoMIG or MMS version, operating current and required reach. Connection and load capacity must be checked for that combination.",
+        "Specify whether you need Up/Down control. Compare the separately described MF250 for suitable length, controls and load capacity at your operating current."
+      ]
+    },
+    "es": {
+      "intro": "La MF155 refrigerada por gas permite elegir un conjunto de cables de 3 o 4 m. El mando Up/Down opcional se indica para la versión de 4 m.",
+      "checks": [
+        "Indique la versión exacta EcoMIG o MMS, la corriente de trabajo y el alcance necesario. La conexión y la capacidad de carga se comprueban para esa combinación.",
+        "Especifique si necesita Up/Down. Compare con MF250, descrito por separado, la longitud, el mando y la capacidad de carga adecuados para su corriente de trabajo."
+      ]
+    }
+  },
+  "mf250": {
+    "sources": [
+      "P.json#mf250",
+      "ACC.json",
+      "PRODUCT_SEO.json#mf250"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "mf155"
+      },
+      {
+        "kind": "product",
+        "id": "ecomig"
+      },
+      {
+        "kind": "product",
+        "id": "mms"
+      }
+    ],
+    "de": {
+      "intro": "MF250 ist ein gasgekühlter MIG/MAG-Brenner mit 4 m Schlauchpaket. Die Wahl mit oder ohne Up/Down gehört bereits in Ihre Anfrage.",
+      "checks": [
+        "Geben Sie die genaue EcoMIG- oder MMS-Ausführung sowie Arbeitsstrom und Arbeitsdauer an. Die Gerätefamilie allein bestätigt noch nicht den passenden Anschluss und die Belastbarkeit.",
+        "Vergleichen Sie MF155, wenn auch eine 3-m-Ausführung infrage kommt. Legen Sie für den Brennervergleich die benötigte Länge, Bedienung und Belastbarkeit zugrunde."
+      ]
+    },
+    "fr": {
+      "intro": "Le MF250 est une torche MIG/MAG refroidie par gaz avec un faisceau de 4 m. Précisez dès la demande si vous souhaitez la commande Up/Down.",
+      "checks": [
+        "Indiquez la version exacte EcoMIG ou MMS ainsi que le courant et la durée de travail. La seule famille du poste ne confirme pas le raccordement ni la capacité de charge.",
+        "Comparez le MF155 si une version de 3 m convient également. Pour comparer les torches, précisez la longueur, la commande et la capacité de charge nécessaires."
+      ]
+    },
+    "it": {
+      "intro": "MF250 è una torcia MIG/MAG raffreddata a gas con fascio cavi da 4 m. Specificate già nella richiesta se desiderate il comando Up/Down.",
+      "checks": [
+        "Indicate la versione EcoMIG o MMS, la corrente e la durata del lavoro. La sola famiglia del generatore non conferma collegamento e capacità di carico.",
+        "Confrontate MF155 se può essere adatta anche una versione da 3 m. Per il confronto tra torce, definite lunghezza, comandi e capacità di carico necessari."
+      ]
+    },
+    "en": {
+      "intro": "MF250 is a gas-cooled MIG/MAG torch with a 4 m cable assembly. State in your enquiry whether Up/Down control is required.",
+      "checks": [
+        "Provide the exact EcoMIG or MMS version, operating current and working duration. The machine family alone does not confirm the correct connection or load capacity.",
+        "Compare MF155 if a 3 m version is also suitable. Base the torch comparison on the required length, controls and load capacity."
+      ]
+    },
+    "es": {
+      "intro": "MF250 es una antorcha MIG/MAG refrigerada por gas con un conjunto de cables de 4 m. Indique en la consulta si necesita el mando Up/Down.",
+      "checks": [
+        "Facilite la versión exacta EcoMIG o MMS, la corriente y la duración del trabajo. La familia del equipo por sí sola no confirma la conexión ni la capacidad de carga.",
+        "Compare MF155 si también le sirve una versión de 3 m. Base la comparación de antorchas en la longitud, el mando y la capacidad de carga necesarios."
+      ]
+    }
+  },
+  "mt170v": {
+    "sources": [
+      "P.json#mt170v",
+      "ACC.json",
+      "PRODUCT_SEO.json#mt170v"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "mt260v"
+      },
+      {
+        "kind": "product",
+        "id": "delta"
+      }
+    ],
+    "de": {
+      "intro": "MT170 V besitzt ein Gasventil am Brenner und ist mit 4 oder 8 m Länge aufgeführt. Dieses Detail unterscheidet die V-Ausführung bei der Zusammenstellung Ihrer WIG-Ausrüstung.",
+      "checks": [
+        "Nennen Sie die genaue Ausführung von Delta, Delta Digital, Delta Digital DS oder i-1600 und die vorhandenen Anschlüsse. Die Zubehörzuordnung allein erweitert nicht die Schweissverfahren des Geräts.",
+        "Geben Sie benötigte Länge, Arbeitsstrom und Einschaltdauer an. Vergleichen Sie MT260 V anhand der konkreten Anschlüsse, Bedienung und Belastbarkeit."
+      ]
+    },
+    "fr": {
+      "intro": "Le MT170 V possède une vanne de gaz sur la torche et figure en longueurs de 4 ou 8 m. Ce détail distingue la version V lors du choix de votre équipement TIG.",
+      "checks": [
+        "Précisez la version exacte Delta, Delta Digital, Delta Digital DS ou i-1600 et les raccordements existants. La liste des accessoires n’ajoute pas de procédés de soudage au poste.",
+        "Indiquez la longueur, le courant et le facteur de marche nécessaires. Comparez le MT260 V selon les raccordements, la commande et la capacité de charge exacts."
+      ]
+    },
+    "it": {
+      "intro": "MT170 V ha la valvola del gas sulla torcia ed è riportata con lunghezze di 4 o 8 m. Questa caratteristica distingue la versione V nella scelta dell’attrezzatura TIG.",
+      "checks": [
+        "Precisate la versione Delta, Delta Digital, Delta Digital DS o i-1600 e i collegamenti esistenti. L’abbinamento degli accessori non aggiunge procedimenti di saldatura al generatore.",
+        "Indicate lunghezza, corrente e ciclo di lavoro necessari. Confrontate MT260 V in base a collegamenti, comandi e capacità di carico specifici."
+      ]
+    },
+    "en": {
+      "intro": "MT170 V has a gas valve on the torch and is listed in 4 or 8 m lengths. This feature distinguishes the V version when selecting your TIG equipment.",
+      "checks": [
+        "Specify the exact Delta, Delta Digital, Delta Digital DS or i-1600 version and existing connections. Accessory listing does not add welding processes to the machine.",
+        "State the required length, operating current and duty cycle. Compare MT260 V using the specific connections, controls and load capacity."
+      ]
+    },
+    "es": {
+      "intro": "MT170 V incorpora una válvula de gas en la antorcha y se indica con longitudes de 4 u 8 m. Este detalle distingue la versión V al elegir el equipo TIG.",
+      "checks": [
+        "Especifique la versión exacta Delta, Delta Digital, Delta Digital DS o i-1600 y sus conexiones. La relación de accesorios no añade procesos de soldadura al equipo.",
+        "Indique la longitud, la corriente y el ciclo de trabajo necesarios. Compare MT260 V según las conexiones, el mando y la capacidad de carga concretos."
+      ]
+    }
+  },
+  "mt260": {
+    "sources": [
+      "P.json#mt260",
+      "ACC.json",
+      "PRODUCT_SEO.json#mt260"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "beta-dx"
+      },
+      {
+        "kind": "product",
+        "id": "omega-ax"
+      },
+      {
+        "kind": "product",
+        "id": "mt260v"
+      }
+    ],
+    "de": {
+      "intro": "MT260 ist gasgekühlt und mit 4 oder 8 m Länge sowie optionalem Potentiometer aufgeführt. Die benötigte Bedienung sollte zusammen mit der Geräteausführung festgelegt werden.",
+      "checks": [
+        "Geben Sie das genaue Modell von Beta digital, Beta DX, Omega AX oder HyperCleaner CT 200 an. Prüfen Sie die konkrete Zuordnung sowie Brenneranschluss und Steueranschluss.",
+        "Nennen Sie die gewünschte Länge und ob ein Potentiometer benötigt wird. MT260 V ist separat mit Gasventil beschrieben; die Zusätze V und Potentiometer bezeichnen unterschiedliche Ausstattungen."
+      ]
+    },
+    "fr": {
+      "intro": "Le MT260 est refroidi par gaz et proposé en 4 ou 8 m avec potentiomètre en option. Le mode de commande souhaité doit être défini avec la version du poste.",
+      "checks": [
+        "Précisez le modèle exact Beta digital, Beta DX, Omega AX ou HyperCleaner CT 200. Vérifiez l’affectation ainsi que les raccordements de torche et de commande.",
+        "Indiquez la longueur et le besoin d’un potentiomètre. Le MT260 V est décrit séparément avec vanne de gaz ; V et potentiomètre désignent des équipements différents."
+      ]
+    },
+    "it": {
+      "intro": "MT260 è raffreddata a gas ed è riportata in lunghezze di 4 o 8 m, con potenziometro opzionale. Il comando necessario va definito insieme alla versione del generatore.",
+      "checks": [
+        "Precisate il modello Beta digital, Beta DX, Omega AX o HyperCleaner CT 200. Verificate l’abbinamento e i collegamenti della torcia e del comando.",
+        "Indicate lunghezza e necessità del potenziometro. MT260 V è descritta separatamente con valvola del gas: V e potenziometro indicano dotazioni diverse."
+      ]
+    },
+    "en": {
+      "intro": "MT260 is gas-cooled and listed in 4 or 8 m lengths with an optional potentiometer. Choose the required controls together with the machine version.",
+      "checks": [
+        "Provide the exact Beta digital, Beta DX, Omega AX or HyperCleaner CT 200 model. Check the specific equipment assignment, torch connection and control connection.",
+        "State the required length and whether a potentiometer is needed. MT260 V is separately described with a gas valve; V and potentiometer denote different features."
+      ]
+    },
+    "es": {
+      "intro": "MT260 está refrigerada por gas y se indica en longitudes de 4 u 8 m, con potenciómetro opcional. El mando necesario debe elegirse junto con la versión del equipo.",
+      "checks": [
+        "Facilite el modelo exacto Beta digital, Beta DX, Omega AX o HyperCleaner CT 200. Compruebe la asignación concreta y las conexiones de antorcha y mando.",
+        "Indique la longitud y si necesita potenciómetro. MT260 V se describe por separado con válvula de gas; V y potenciómetro corresponden a características diferentes."
+      ]
+    }
+  },
+  "mt260v": {
+    "sources": [
+      "P.json#mt260v",
+      "ACC.json",
+      "PRODUCT_SEO.json#mt260v"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "mt170v"
+      },
+      {
+        "kind": "product",
+        "id": "delta"
+      },
+      {
+        "kind": "product",
+        "id": "mt260"
+      }
+    ],
+    "de": {
+      "intro": "Beim MT260 V ist das Gasventil am Brenner das entscheidende Ausstattungsmerkmal. Angeboten sind 4 oder 8 m Länge; der MT260 ohne V ist separat beschrieben.",
+      "checks": [
+        "Nennen Sie die vollständige Ausführung von Delta, Delta Digital, Delta Digital DS oder i-1600. Vorhandener Anschluss und Gasführung gehören zur Prüfung der konkreten Zusammenstellung.",
+        "Geben Sie Arbeitsstrom, Einschaltdauer und benötigte Reichweite an. Diese Angaben ermöglichen den gezielten Vergleich mit MT170 V für Ihre konkrete Arbeitsaufgabe."
+      ]
+    },
+    "fr": {
+      "intro": "La vanne de gaz sur la torche est la caractéristique déterminante du MT260 V. Les longueurs indiquées sont 4 ou 8 m ; le MT260 sans V est décrit séparément.",
+      "checks": [
+        "Précisez la version complète Delta, Delta Digital, Delta Digital DS ou i-1600. Le raccordement existant et le circuit de gaz doivent être vérifiés pour la configuration choisie.",
+        "Indiquez le courant, le facteur de marche et la portée nécessaires. Ces précisions permettent de comparer le MT170 V pour votre tâche exacte."
+      ]
+    },
+    "it": {
+      "intro": "La valvola del gas sulla torcia è la caratteristica determinante di MT260 V. Le lunghezze riportate sono 4 o 8 m; MT260 senza V è descritta separatamente.",
+      "checks": [
+        "Precisate la versione completa Delta, Delta Digital, Delta Digital DS o i-1600. Collegamento esistente e circuito del gas vanno verificati per la configurazione scelta.",
+        "Indicate corrente, ciclo di lavoro e raggio d’azione necessari. Questi dati consentono il confronto con MT170 V per il lavoro specifico."
+      ]
+    },
+    "en": {
+      "intro": "The gas valve on the torch is the defining feature of MT260 V. Listed lengths are 4 or 8 m; MT260 without V is described separately.",
+      "checks": [
+        "State the complete Delta, Delta Digital, Delta Digital DS or i-1600 version. Existing connection and gas routing must be checked for the selected configuration.",
+        "Provide the operating current, duty cycle and required reach. These details enable a focused comparison with MT170 V for your specific task."
+      ]
+    },
+    "es": {
+      "intro": "La válvula de gas en la antorcha es la característica determinante de MT260 V. Se indican longitudes de 4 u 8 m; MT260 sin V se describe por separado.",
+      "checks": [
+        "Indique la versión completa Delta, Delta Digital, Delta Digital DS o i-1600. La conexión existente y el circuito de gas deben comprobarse para la configuración elegida.",
+        "Facilite la corriente, el ciclo de trabajo y el alcance necesarios. Estos datos permiten comparar MT170 V para su tarea concreta."
+      ]
+    }
+  },
+  "massekabel-25": {
+    "sources": [
+      "P.json#massekabel-25",
+      "ACC.json",
+      "PRODUCT_SEO.json#massekabel-25"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "theta-60"
+      },
+      {
+        "kind": "product",
+        "id": "theta-120"
+      },
+      {
+        "kind": "product",
+        "id": "theta-60-aut"
+      }
+    ],
+    "de": {
+      "intro": "Das Massekabel ist mit 25 mm² Querschnitt und 4 m Länge aufgeführt. Für die Auswahl zählt zusätzlich die konkrete Theta-Ausführung und ihr Anschluss.",
+      "checks": [
+        "Nennen Sie das vollständige Modell samt HSC- oder AUT-Zusatz. Die aufgeführten Gerätefamilien Theta 60, 120 und 180 ersetzen nicht die Anschlussprüfung am vorhandenen Gerät.",
+        "Prüfen Sie, ob 4 m für den Weg zum Werkstück ausreichen, und beschreiben Sie vorhandenen Stecker und Werkstückklemme. Das Kabel allein bestimmt keine Schneidleistung."
+      ]
+    },
+    "fr": {
+      "intro": "Le câble de retour est indiqué avec une section de 25 mm² et une longueur de 4 m. La version exacte Theta et son raccordement comptent également pour le choix.",
+      "checks": [
+        "Précisez le modèle complet avec le suffixe HSC ou AUT. Les familles Theta 60, 120 et 180 mentionnées ne remplacent pas la vérification du raccordement sur le poste existant.",
+        "Vérifiez si 4 m suffisent pour atteindre la pièce et décrivez la fiche et la pince existantes. Le câble seul ne détermine pas la capacité de coupe."
+      ]
+    },
+    "it": {
+      "intro": "Il cavo di ritorno è riportato con sezione di 25 mm² e lunghezza di 4 m. Per la scelta contano anche la versione Theta e il collegamento esatto.",
+      "checks": [
+        "Precisate il modello completo con sigla HSC o AUT. Le famiglie Theta 60, 120 e 180 indicate non sostituiscono la verifica del collegamento sul generatore esistente.",
+        "Verificate se 4 m bastano per raggiungere il pezzo e descrivete connettore e pinza esistenti. Il solo cavo non determina la capacità di taglio."
+      ]
+    },
+    "en": {
+      "intro": "The return cable is listed with a 25 mm² cross-section and a length of 4 m. Selection also depends on the exact Theta version and its connection.",
+      "checks": [
+        "State the complete model, including HSC or AUT. The listed Theta 60, 120 and 180 families do not replace checking the connection on the existing machine.",
+        "Check whether 4 m reaches the workpiece and describe the existing plug and work clamp. The cable alone does not determine cutting capacity."
+      ]
+    },
+    "es": {
+      "intro": "El cable de retorno se indica con una sección de 25 mm² y una longitud de 4 m. La elección también depende de la versión exacta Theta y su conexión.",
+      "checks": [
+        "Indique el modelo completo, incluido HSC o AUT. Las familias Theta 60, 120 y 180 indicadas no sustituyen la comprobación de la conexión del equipo existente.",
+        "Compruebe si 4 m bastan para llegar a la pieza y describa el conector y la pinza existentes. El cable por sí solo no determina la capacidad de corte."
+      ]
+    }
+  },
+  "vtbox-s25": {
+    "sources": [
+      "P.json#vtbox-s25",
+      "ACC.json",
+      "PRODUCT_SEO.json#vtbox-s25"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "theta-40"
+      },
+      {
+        "kind": "subcategory",
+        "id": "zubehoer",
+        "sub": "Verschleissteile"
+      }
+    ],
+    "de": {
+      "intro": "Diese Box gehört zum S-25-Brenner, der in der Theta 40 fest verbaut ist. Die genaue Brennerbezeichnung ist wichtiger als die Ähnlichkeit mit anderen Verschleissteileboxen.",
+      "checks": [
+        "Der aufgeführte Inhalt umfasst fünf kurze Schneiddüsen mit 0,8 mm, eine kurze Elektrode, eine Aussenschutzdüse und einen Diffusor. Vergleichen Sie die benötigten Teile mit dieser Zusammenstellung.",
+        "Nennen Sie die Theta-Ausführung, die genaue Brennerbezeichnung und die zu ersetzenden Teile. So lassen sich der S-25-Satz und die separat aufgeführten PSHB-Verschleissteile eindeutig zuordnen."
+      ]
+    },
+    "fr": {
+      "intro": "Ce coffret est destiné à la torche S 25 intégrée à la Theta 40. La désignation exacte de la torche prime sur la ressemblance avec d’autres coffrets de consommables.",
+      "checks": [
+        "Le contenu indiqué comprend cinq buses de coupe courtes de 0,8 mm, une électrode courte, une buse de protection extérieure et un diffuseur. Comparez les pièces nécessaires avec cette composition.",
+        "Précisez la version Theta, la désignation exacte de la torche et les pièces à remplacer. Ces indications permettent de distinguer le jeu S 25 des consommables PSHB décrits séparément."
+      ]
+    },
+    "it": {
+      "intro": "Questa confezione è destinata alla torcia S 25 integrata nella Theta 40. La sigla esatta della torcia conta più della somiglianza con altre confezioni di consumabili.",
+      "checks": [
+        "Il contenuto indicato comprende cinque ugelli di taglio corti da 0,8 mm, un elettrodo corto, un ugello di protezione esterno e un diffusore. Confrontate i pezzi necessari con questa composizione.",
+        "Precisate la versione Theta, la sigla esatta della torcia e i pezzi da sostituire. Questi dati permettono di distinguere il kit S 25 dai consumabili PSHB descritti separatamente."
+      ]
+    },
+    "en": {
+      "intro": "This box is assigned to the S 25 torch built into Theta 40. The exact torch designation matters more than a resemblance to other consumables boxes.",
+      "checks": [
+        "The listed contents are five short 0.8 mm cutting nozzles, one short electrode, one outer protective nozzle and one diffuser. Compare the parts you need with this set.",
+        "Provide the Theta version, exact torch designation and parts to replace. These details distinguish the S 25 set from the separately listed PSHB consumables."
+      ]
+    },
+    "es": {
+      "intro": "Esta caja corresponde a la antorcha S 25 integrada en Theta 40. La denominación exacta de la antorcha importa más que su parecido con otras cajas de consumibles.",
+      "checks": [
+        "El contenido indicado comprende cinco boquillas de corte cortas de 0,8 mm, un electrodo corto, una boquilla de protección exterior y un difusor. Compare las piezas necesarias con esta composición.",
+        "Indique la versión Theta, la denominación exacta de la antorcha y las piezas que debe sustituir. Estos datos permiten distinguir el juego S 25 de los consumibles PSHB descritos por separado."
+      ]
+    }
+  },
+  "pshb125": {
+    "sources": [
+      "P.json#pshb125",
+      "ACC.json",
+      "PRODUCT_SEO.json#pshb125"
+    ],
+    "links": [
+      {
+        "kind": "product",
+        "id": "theta-120"
+      },
+      {
+        "kind": "product",
+        "id": "psab125"
+      },
+      {
+        "kind": "product",
+        "id": "vtbox-pshb125"
+      }
+    ],
+    "de": {
+      "intro": "PSHB 125 ist der Theta 120 HSC zugeordnet und mit 6 oder 12 m Länge aufgeführt. Geräteausführung, Brennertyp und benötigte Reichweite bilden die Grundlage der Auswahl.",
+      "checks": [
+        "Geben Sie ausdrücklich an, ob eine Theta 120 HSC oder AUT vorhanden ist. PSAB 125 ist als eigener Automationsbrenner aufgeführt und wird nicht mit PSHB 125 gleichgesetzt.",
+        "Nennen Sie die benötigte Länge und die vorhandene Brennerbezeichnung. Für Ersatzteile ist die Verschleissteilebox PSHB 125 separat beschrieben; Schneidgrenzen sind an der konkreten Anlage zu prüfen."
+      ]
+    },
+    "fr": {
+      "intro": "Le PSHB 125 est affecté à la Theta 120 HSC et indiqué en longueurs de 6 ou 12 m. Version du poste, type de torche et portée nécessaire guident le choix.",
+      "checks": [
+        "Indiquez explicitement si vous possédez une Theta 120 HSC ou AUT. Le PSAB 125 est une torche d’automatisation distincte et n’est pas assimilé au PSHB 125.",
+        "Précisez la longueur et la désignation de la torche existante. Le coffret de consommables PSHB 125 est décrit séparément ; les limites de coupe doivent être vérifiées pour l’installation exacte."
+      ]
+    },
+    "it": {
+      "intro": "PSHB 125 è abbinata alla Theta 120 HSC ed è riportata in lunghezze di 6 o 12 m. Versione del generatore, tipo di torcia e raggio d’azione necessario guidano la scelta.",
+      "checks": [
+        "Indicate espressamente se disponete di una Theta 120 HSC o AUT. PSAB 125 è una torcia distinta per automazione e non viene equiparata a PSHB 125.",
+        "Precisate lunghezza e sigla della torcia esistente. La confezione di consumabili PSHB 125 è descritta separatamente; i limiti di taglio vanno verificati sull’impianto specifico."
+      ]
+    },
+    "en": {
+      "intro": "PSHB 125 is assigned to Theta 120 HSC and listed in 6 or 12 m lengths. Machine version, torch type and required reach guide the selection.",
+      "checks": [
+        "Specify whether the existing machine is Theta 120 HSC or AUT. PSAB 125 is listed as a separate automation torch and is not treated as equivalent to PSHB 125.",
+        "State the required length and existing torch designation. The PSHB 125 consumables box is described separately; cutting limits must be checked for the specific system."
+      ]
+    },
+    "es": {
+      "intro": "PSHB 125 corresponde a Theta 120 HSC y se indica en longitudes de 6 o 12 m. La versión del equipo, el tipo de antorcha y el alcance necesario guían la elección.",
+      "checks": [
+        "Especifique si dispone de una Theta 120 HSC o AUT. PSAB 125 se indica como una antorcha de automatización distinta y no se equipara a PSHB 125.",
+        "Indique la longitud y la denominación de la antorcha existente. La caja de consumibles PSHB 125 se describe por separado; los límites de corte deben comprobarse para el sistema concreto."
+      ]
+    }
   }
 }

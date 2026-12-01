@@ -1326,6 +1326,12 @@ Ausstattung: Querschnitte: 25 · 35 · 50 · 70 · 90 mm²; Länge: 4 m; Für: H
 URL: https://www.ves-tech.ch/produkte/zubehoer/massekabel-25/
 Kategorie: Zubehör / Kabel · Typ: Kabel · Art.-Nr.: MASSEKABEL-25 · Preis: auf Anfrage (CHF)
 Massekabel für die Plasmaschneider Theta 60, Theta 120 und Theta 180.
+Das Massekabel ist mit 25 mm² Querschnitt und 4 m Länge aufgeführt. Für die Auswahl zählt zusätzlich die konkrete Theta-Ausführung und ihr Anschluss.
+- Nennen Sie das vollständige Modell samt HSC- oder AUT-Zusatz. Die aufgeführten Gerätefamilien Theta 60, 120 und 180 ersetzen nicht die Anschlussprüfung am vorhandenen Gerät.
+- Prüfen Sie, ob 4 m für den Weg zum Werkstück ausreichen, und beschreiben Sie vorhandenen Stecker und Werkstückklemme. Das Kabel allein bestimmt keine Schneidleistung.
+Weiterführend: [MAHE Theta 60 HSC](https://www.ves-tech.ch/produkte/plasmaschneiden/theta-60/)
+Weiterführend: [MAHE Theta 120 HSC](https://www.ves-tech.ch/produkte/plasmaschneiden/theta-120/)
+Weiterführend: [MAHE Theta 60 AUT](https://www.ves-tech.ch/produkte/plasmaschneiden/theta-60-aut/)
 Ausstattung: Querschnitt: 25 mm²; Länge: 4 m; Für: Theta 60 · 120 · 180 (HSC / AUT).
 
 ### MAHE MG500
@@ -1371,12 +1377,24 @@ Ausstattung: Typ: MIG/MAG wassergekühlt; Länge: 4 m; Option: wahlweise mit Up/
 URL: https://www.ves-tech.ch/produkte/zubehoer/mf155/
 Kategorie: Zubehör / Brenner · Typ: Brenner · Art.-Nr.: MF155 · Preis: auf Anfrage (CHF)
 Gasgekühlter MIG/MAG-Brenner für EcoMIG und MMS, in 3 oder 4 m Länge.
+Beim gasgekühlten MF155 wählen Sie zwischen 3 und 4 m Schlauchpaketlänge. Die optionale Up/Down-Bedienung ist für die 4-m-Ausführung angegeben.
+- Nennen Sie die genaue EcoMIG- oder MMS-Ausführung, den Arbeitsstrom und die benötigte Reichweite. Anschluss und Belastbarkeit werden für diese Kombination geprüft.
+- Geben Sie ausdrücklich an, ob Sie Up/Down benötigen. Vergleichen Sie mit dem separat beschriebenen MF250 die passende Länge, Bedienung und Belastbarkeit für Ihren Arbeitsstrom.
+Weiterführend: [MAHE MF250](https://www.ves-tech.ch/produkte/zubehoer/mf250/)
+Weiterführend: [MAHE EcoMIG Digital / Analog](https://www.ves-tech.ch/produkte/schweissgeraete/ecomig/)
+Weiterführend: [MAHE MMS 2000 / 3000](https://www.ves-tech.ch/produkte/schweissgeraete/mms/)
 Ausstattung: Typ: MIG/MAG gasgekühlt; Länge: 3 / 4 m; Option: 4 m wahlweise mit Up/Down.
 
 ### MAHE MF250
 URL: https://www.ves-tech.ch/produkte/zubehoer/mf250/
 Kategorie: Zubehör / Brenner · Typ: Brenner · Art.-Nr.: MF250 · Preis: auf Anfrage (CHF)
 Gasgekühlter MIG/MAG-Brenner in 4 m Länge für EcoMIG und MMS, wahlweise mit Up/Down.
+MF250 ist ein gasgekühlter MIG/MAG-Brenner mit 4 m Schlauchpaket. Die Wahl mit oder ohne Up/Down gehört bereits in Ihre Anfrage.
+- Geben Sie die genaue EcoMIG- oder MMS-Ausführung sowie Arbeitsstrom und Arbeitsdauer an. Die Gerätefamilie allein bestätigt noch nicht den passenden Anschluss und die Belastbarkeit.
+- Vergleichen Sie MF155, wenn auch eine 3-m-Ausführung infrage kommt. Legen Sie für den Brennervergleich die benötigte Länge, Bedienung und Belastbarkeit zugrunde.
+Weiterführend: [MAHE MF155](https://www.ves-tech.ch/produkte/zubehoer/mf155/)
+Weiterführend: [MAHE EcoMIG Digital / Analog](https://www.ves-tech.ch/produkte/schweissgeraete/ecomig/)
+Weiterführend: [MAHE MMS 2000 / 3000](https://www.ves-tech.ch/produkte/schweissgeraete/mms/)
 Ausstattung: Typ: MIG/MAG gasgekühlt; Länge: 4 m; Option: wahlweise mit Up/Down.
 
 ### MAHE MT170
@@ -1394,6 +1412,11 @@ Ausstattung: Typ: WIG gasgekühlt; Länge: 4 / 8 m; Option: wahlweise mit Potent
 URL: https://www.ves-tech.ch/produkte/zubehoer/mt170v/
 Kategorie: Zubehör / Brenner · Typ: Brenner · Art.-Nr.: MT170V · Preis: auf Anfrage (CHF)
 Gasgekühlter WIG-Brenner für Delta, Delta Digital, Delta Digital DS und i-1600, mit Gasventil am Brenner.
+MT170 V besitzt ein Gasventil am Brenner und ist mit 4 oder 8 m Länge aufgeführt. Dieses Detail unterscheidet die V-Ausführung bei der Zusammenstellung Ihrer WIG-Ausrüstung.
+- Nennen Sie die genaue Ausführung von Delta, Delta Digital, Delta Digital DS oder i-1600 und die vorhandenen Anschlüsse. Die Zubehörzuordnung allein erweitert nicht die Schweissverfahren des Geräts.
+- Geben Sie benötigte Länge, Arbeitsstrom und Einschaltdauer an. Vergleichen Sie MT260 V anhand der konkreten Anschlüsse, Bedienung und Belastbarkeit.
+Weiterführend: [MAHE MT260 V](https://www.ves-tech.ch/produkte/zubehoer/mt260v/)
+Weiterführend: [MAHE Delta 1800](https://www.ves-tech.ch/produkte/schweissgeraete/delta/)
 Ausstattung: Typ: WIG gasgekühlt; Länge: 4 / 8 m; Ausstattung: Gasventil am Brenner.
 
 ### MAHE MT180W
@@ -1418,12 +1441,24 @@ Ausstattung: Typ: WIG wassergekühlt; Länge: 4 / 8 m; Option: wahlweise mit Pot
 URL: https://www.ves-tech.ch/produkte/zubehoer/mt260/
 Kategorie: Zubehör / Brenner · Typ: Brenner · Art.-Nr.: MT260 · Preis: auf Anfrage (CHF)
 Gasgekühlter WIG-Brenner für Beta digital, Beta DX, Omega AX und HyperCleaner CT 200.
+MT260 ist gasgekühlt und mit 4 oder 8 m Länge sowie optionalem Potentiometer aufgeführt. Die benötigte Bedienung sollte zusammen mit der Geräteausführung festgelegt werden.
+- Geben Sie das genaue Modell von Beta digital, Beta DX, Omega AX oder HyperCleaner CT 200 an. Prüfen Sie die konkrete Zuordnung sowie Brenneranschluss und Steueranschluss.
+- Nennen Sie die gewünschte Länge und ob ein Potentiometer benötigt wird. MT260 V ist separat mit Gasventil beschrieben; die Zusätze V und Potentiometer bezeichnen unterschiedliche Ausstattungen.
+Weiterführend: [MAHE Beta DX](https://www.ves-tech.ch/produkte/schweissgeraete/beta-dx/)
+Weiterführend: [MAHE Omega AX](https://www.ves-tech.ch/produkte/schweissgeraete/omega-ax/)
+Weiterführend: [MAHE MT260 V](https://www.ves-tech.ch/produkte/zubehoer/mt260v/)
 Ausstattung: Typ: WIG gasgekühlt; Länge: 4 / 8 m; Option: wahlweise mit Potentiometer.
 
 ### MAHE MT260 V
 URL: https://www.ves-tech.ch/produkte/zubehoer/mt260v/
 Kategorie: Zubehör / Brenner · Typ: Brenner · Art.-Nr.: MT260V · Preis: auf Anfrage (CHF)
 Gasgekühlter WIG-Brenner mit Gasventil am Brenner, in 4 oder 8 m Länge, für Delta, Delta Digital, Delta Digital DS und i-1600.
+Beim MT260 V ist das Gasventil am Brenner das entscheidende Ausstattungsmerkmal. Angeboten sind 4 oder 8 m Länge; der MT260 ohne V ist separat beschrieben.
+- Nennen Sie die vollständige Ausführung von Delta, Delta Digital, Delta Digital DS oder i-1600. Vorhandener Anschluss und Gasführung gehören zur Prüfung der konkreten Zusammenstellung.
+- Geben Sie Arbeitsstrom, Einschaltdauer und benötigte Reichweite an. Diese Angaben ermöglichen den gezielten Vergleich mit MT170 V für Ihre konkrete Arbeitsaufgabe.
+Weiterführend: [MAHE MT170 V](https://www.ves-tech.ch/produkte/zubehoer/mt170v/)
+Weiterführend: [MAHE Delta 1800](https://www.ves-tech.ch/produkte/schweissgeraete/delta/)
+Weiterführend: [MAHE MT260](https://www.ves-tech.ch/produkte/zubehoer/mt260/)
 Ausstattung: Typ: WIG gasgekühlt; Länge: 4 / 8 m; Ausstattung: Gasventil am Brenner.
 
 ### MAHE PSHB 65
@@ -1436,6 +1471,12 @@ Ausstattung: Typ: Plasmaschneidbrenner; Für: Theta 60 HSC; Längen: 6 / 12 m.
 URL: https://www.ves-tech.ch/produkte/zubehoer/pshb125/
 Kategorie: Zubehör / Plasmabrenner · Typ: Plasmabrenner · Art.-Nr.: PSHB125 · Preis: auf Anfrage (CHF)
 Plasmaschneidbrenner für die Theta 120 HSC mit bis zu 55 mm Schneidleistung, erhältlich in Längen von 6 und 12 Metern.
+PSHB 125 ist der Theta 120 HSC zugeordnet und mit 6 oder 12 m Länge aufgeführt. Geräteausführung, Brennertyp und benötigte Reichweite bilden die Grundlage der Auswahl.
+- Geben Sie ausdrücklich an, ob eine Theta 120 HSC oder AUT vorhanden ist. PSAB 125 ist als eigener Automationsbrenner aufgeführt und wird nicht mit PSHB 125 gleichgesetzt.
+- Nennen Sie die benötigte Länge und die vorhandene Brennerbezeichnung. Für Ersatzteile ist die Verschleissteilebox PSHB 125 separat beschrieben; Schneidgrenzen sind an der konkreten Anlage zu prüfen.
+Weiterführend: [MAHE Theta 120 HSC](https://www.ves-tech.ch/produkte/plasmaschneiden/theta-120/)
+Weiterführend: [MAHE PSAB 125](https://www.ves-tech.ch/produkte/zubehoer/psab125/)
+Weiterführend: [MAHE Verschleissteilebox PSHB 125](https://www.ves-tech.ch/produkte/zubehoer/vtbox-pshb125/)
 Ausstattung: Typ: Plasmaschneidbrenner; Für: Theta 120 HSC; Längen: 6 / 12 m.
 
 ### MAHE PSHB 160
@@ -1460,6 +1501,11 @@ Ausstattung: Typ: Plasmaschneidbrenner; Für: Theta 120 AUT; Längen: 6 / 12 m.
 URL: https://www.ves-tech.ch/produkte/zubehoer/vtbox-s25/
 Kategorie: Zubehör / Verschleissteile · Typ: Verschleiss · Art.-Nr.: VTBOX-S25 · Preis: auf Anfrage (CHF)
 Verschleissteilebox für den fest in der Theta 40 verbauten Plasmaschneidbrenner S 25.
+Diese Box gehört zum S-25-Brenner, der in der Theta 40 fest verbaut ist. Die genaue Brennerbezeichnung ist wichtiger als die Ähnlichkeit mit anderen Verschleissteileboxen.
+- Der aufgeführte Inhalt umfasst fünf kurze Schneiddüsen mit 0,8 mm, eine kurze Elektrode, eine Aussenschutzdüse und einen Diffusor. Vergleichen Sie die benötigten Teile mit dieser Zusammenstellung.
+- Nennen Sie die Theta-Ausführung, die genaue Brennerbezeichnung und die zu ersetzenden Teile. So lassen sich der S-25-Satz und die separat aufgeführten PSHB-Verschleissteile eindeutig zuordnen.
+Weiterführend: [MAHE Theta 40](https://www.ves-tech.ch/produkte/plasmaschneiden/theta-40/)
+Weiterführend: [Verschleissteile](https://www.ves-tech.ch/produkte/zubehoer/verschleissteile/)
 Ausstattung: Für: S 25; Schneiddüsen: 5x 0,8 mm kurz; Elektrode: 1x kurz; Aussenschutzdüse: 1x; Diffusor: 1x.
 
 ### MAHE Verschleissteilebox PSHB 65
@@ -1490,6 +1536,11 @@ Ausstattung: Für: EcoMIG · MMS; Stahl: 0,6/0,8 · 0,8/1,0 · 1,0/1,2 · 1,2/1,
 URL: https://www.ves-tech.ch/produkte/zubehoer/drahtvorschubrollen-hyper/
 Kategorie: Zubehör / Verschleissteile · Typ: Vorschubrolle · Art.-Nr.: DRAHTVORSCHUBROLLEN-HYPER · Preis: auf Anfrage (CHF)
 Drahtvorschubrollen für die HyperMIG-X-Serie, mit Ausführungen für Stahl und Aluminium sowie gerändelten Varianten.
+Die passende Vorschubrolle richtet sich nach Drahtwerkstoff, Drahtdurchmesser und Geräteausführung. Für HyperMIG X sind Stahl-, Aluminium- und gerändelte Ausführungen getrennt aufgeführt.
+- Geben Sie Drahtwerkstoff und Durchmesser an. Wählen Sie die Nutabmessung aus der jeweiligen Tabellenzeile; gleiche Abmessungen allein bedeuten nicht dieselbe Rollenausführung.
+- Nennen Sie das genaue Modell und den vorhandenen Vorschub. Die serienmässige Bestückung unterscheidet sich zwischen der 300-A-Ausführung und den Ausführungen mit 350–600 A.
+Weiterführend: [MAHE HyperMIG X](https://www.ves-tech.ch/produkte/schweissgeraete/hypermig-x/)
+Weiterführend: [MAHE HyperMIG TWIN](https://www.ves-tech.ch/produkte/schweissgeraete/hypermig-twin/)
 Ausstattung: Für: HyperMIG X; Stahl: 0,8/1,0 · 1,0/1,2 · 1,2/1,6 mm; Gerändelt: 1,0/1,2 · 1,2/1,6 mm; Aluminium: 1,0/1,2 · 1,2/1,6 mm; Serienmässig: 0,8/1,0 mm Stahl bei 300 A · 1,0/1,2 mm Stahl bei 350–600 A.
 
 ### MAHE Zwischenschlauchpaket

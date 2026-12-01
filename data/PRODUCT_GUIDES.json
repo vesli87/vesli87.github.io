@@ -1862,7 +1862,7 @@
     "it": {
       "intro": "Per la torcia MF155 raffreddata a gas potete scegliere un fascio cavi da 3 o 4 m. Il comando Up/Down opzionale è indicato per la versione da 4 m.",
       "checks": [
-        "Precisate la versione EcoMIG o MMS, la corrente di lavoro e la raggio d’azione necessario. Collegamento e capacità di carico vanno verificati per questa combinazione.",
+        "Precisate la versione EcoMIG o MMS, la corrente di lavoro e il raggio d’azione necessario. Collegamento e capacità di carico vanno verificati per questa combinazione.",
         "Indicate espressamente se serve Up/Down. Confrontate con MF250, descritto separatamente, lunghezza, comandi e capacità di carico adatti alla corrente di lavoro."
       ]
     },

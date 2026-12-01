@@ -1657,6 +1657,7 @@ def page_legal(lang, kind):
                 .replace('{runtime_summary}', C.t(lang, 'privacy_summary'))
                 .replace('{company_uid}', e(C.COMPANY['uid']))
                 .replace('{company_legal_name}', e(C.COMPANY['legal_name']))
+                .replace('{contact_languages}', e(C.t(lang, 'contact_languages')))
                 .replace('{privacy_url}', C.u_page(lang, 'privacy')))
     secs = "".join(
         f"<section><h2>{e(h)}</h2>{b if b.lstrip().startswith('<') else '<p>' + b + '</p>'}</section>"
@@ -1693,6 +1694,7 @@ def page_about(lang):
         owner=C.COMPANY["owner"], street=C.COMPANY["street"], zip=C.COMPANY["zip"],
         city=C.COMPANY["city"], region_name=C.regionName(lang, C.COMPANY["region"]),
         hours=C.zeiten(lang), partner=C.WORKSHOP["partner"],
+        contact_languages=e(C.t(lang, "contact_languages")),
         ws_street=C.WORKSHOP["street"], ws_zip=C.WORKSHOP["zip"],
         ws_city=C.WORKSHOP["city"], ws_region_name=C.regionName(lang, C.WORKSHOP["region"]),
         url_kalib=C.u_service(lang, "calib"),

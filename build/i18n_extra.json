@@ -162,7 +162,7 @@
       ],
       [
         "Kontakt und Erreichbarkeit",
-        "<p>Telefon: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-Mail: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Website: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Telefonisch erreichbar: Mo–Fr 07:30–17:00. Besuch in der Werkstatt in Herisau nach Vereinbarung.</p><p>Beratung auf Deutsch, Tschechisch und Englisch.</p>"
+        "<p>Telefon: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-Mail: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Website: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Telefonisch erreichbar: Mo–Fr 07:30–17:00. Besuch in der Werkstatt in Herisau nach Vereinbarung.</p><p>{contact_languages}</p>"
       ],
       [
         "Rechtliche Grundlage dieser Angaben",
@@ -488,7 +488,7 @@
       ],
       [
         "Sprachen und Erreichbarkeit",
-        "<p>Wir beraten Sie auf Deutsch, Tschechisch und Englisch. Telefonisch sind wir zu folgenden Zeiten erreichbar: {hours}. Besuche in der Werkstatt sind nach Vereinbarung möglich, damit wir ausreichend Zeit für Ihr Anliegen einplanen können.</p>"
+        "<p>{contact_languages}</p><p>Telefonisch sind wir zu folgenden Zeiten erreichbar: {hours}. Besuche in der Werkstatt sind nach Vereinbarung möglich.</p>"
       ],
       [
         "Kundenreferenzen",
@@ -890,7 +890,7 @@
       ],
       [
         "Contact et disponibilité",
-        "<p>Téléphone : <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-mail : <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Site web : <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Joignable par téléphone : lun.–ven. 07h30–17h00. Visite à l'atelier de Herisau sur rendez-vous.</p><p>Conseil en allemand, en tchèque et en anglais.</p>"
+        "<p>Téléphone : <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-mail : <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Site web : <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Joignable par téléphone : lun.–ven. 07h30–17h00. Visite à l'atelier de Herisau sur rendez-vous.</p><p>{contact_languages}</p>"
       ],
       [
         "Base légale de ces indications",
@@ -1216,7 +1216,7 @@
       ],
       [
         "Langues et disponibilité",
-        "<p>Conseil en allemand, en tchèque et en anglais. Disponibilité par téléphone : {hours}. Les visites à l’atelier se font sur rendez-vous pour garantir que quelqu’un sera présent pour vous accueillir.</p>"
+        "<p>{contact_languages}</p><p>Disponibilité par téléphone : {hours}. Les visites à l’atelier se font sur rendez-vous.</p>"
       ],
       [
         "Ce qui, volontairement, ne figure pas ici",
@@ -1618,7 +1618,7 @@
       ],
       [
         "Contatto e reperibilità",
-        "<p>Telefono: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-mail: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Sito web: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Raggiungibile per telefono: lun.–ven. 07:30–17:00. Visita in officina a Herisau su appuntamento.</p><p>Consulenza in tedesco, ceco e inglese.</p>"
+        "<p>Telefono: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>E-mail: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Sito web: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Raggiungibile per telefono: lun.–ven. 07:30–17:00. Visita in officina a Herisau su appuntamento.</p><p>{contact_languages}</p>"
       ],
       [
         "Base legale di queste indicazioni",
@@ -1944,7 +1944,7 @@
       ],
       [
         "Lingue e reperibilità",
-        "<p>Consulenza in tedesco, ceco e inglese. Per telefono {hours}. Visita in officina su appuntamento: così qualcuno è presente e l’apparecchio non resta davanti a una porta chiusa.</p>"
+        "<p>{contact_languages}</p><p>Orario telefonico: {hours}. Visite in officina su appuntamento.</p>"
       ],
       [
         "Cosa scegliamo di non pubblicare",
@@ -2543,7 +2543,7 @@
       ],
       [
         "Languages and contact hours",
-        "<p>We provide advice in German, Czech and English. Telephone hours: {hours}. Workshop visits are by appointment so that we can allow sufficient time for your enquiry.</p>"
+        "<p>{contact_languages}</p><p>Telephone hours: {hours}. Workshop visits are by appointment.</p>"
       ],
       [
         "Customer references",
@@ -2621,7 +2621,7 @@
       ],
       [
         "Contact and availability",
-        "<p>Telephone: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>Email: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Website: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Telephone hours: Mon–Fri 07:30–17:00. Visits to the Herisau workshop by appointment.</p><p>Advice in German, Czech and English.</p>"
+        "<p>Telephone: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>Email: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Website: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Telephone hours: Mon–Fri 07:30–17:00. Visits to the Herisau workshop by appointment.</p><p>{contact_languages}</p>"
       ],
       [
         "Legal basis for these details",
@@ -3271,7 +3271,7 @@
       ],
       [
         "Idiomas y horario de contacto",
-        "<p>Ofrecemos asesoramiento en alemán, checo e inglés. Horario telefónico: {hours}. Las visitas al taller requieren cita previa para poder dedicar el tiempo necesario a su consulta.</p>"
+        "<p>{contact_languages}</p><p>Horario telefónico: {hours}. Las visitas al taller requieren cita previa.</p>"
       ],
       [
         "Referencias de clientes",
@@ -3349,7 +3349,7 @@
       ],
       [
         "Contacto y disponibilidad",
-        "<p>Teléfono: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>Correo: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Sitio web: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Horario telefónico: lun.–vie. 07:30–17:00. Visitas al taller de Herisau con cita previa.</p><p>Asesoramiento en alemán, checo e inglés.</p>"
+        "<p>Teléfono: <a href=\"tel:+41767109139\">+41 76 710 91 39</a><br>Correo: <a href=\"mailto:info@ves-tech.ch\">info@ves-tech.ch</a><br>Sitio web: <a href=\"https://www.ves-tech.ch/\">www.ves-tech.ch</a></p><p>Horario telefónico: lun.–vie. 07:30–17:00. Visitas al taller de Herisau con cita previa.</p><p>{contact_languages}</p>"
       ],
       [
         "Base jurídica de estos datos",

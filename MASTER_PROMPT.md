@@ -1842,3 +1842,12 @@ bestehenden MPT-Arbeitsbereiche. Titel, URLs, Herstellerdaten und das
 Vergleichslayout bleiben erhalten. Keine zusätzlichen Ortsseiten, eigenen
 Filialen, Herstellerbeauftragungen oder garantierten Suchpositionen. Die
 Metadaten bleiben je Sprache vollständig und höchstens 155 Zeichen lang.
+
+### Einheitliche Beratungs-Sprachen, 01.12.2026
+
+Kontaktseite, Impressum und Unternehmensvorstellung verwenden in DE/FR/IT/EN/ES
+denselben übersetzten Text `contact_languages`: telefonische Beratung auf
+Deutsch, Tschechisch und Polnisch; andere Sprachen per E-Mail. Die bisherigen
+separaten Englisch-Zusagen in Impressum und Unternehmensvorstellung sind
+ersetzt. Die Vorlagen setzen den gemeinsamen Text HTML-escaped ein; keine
+Änderung an Öffnungszeiten oder weiteren Sprachzusagen.
